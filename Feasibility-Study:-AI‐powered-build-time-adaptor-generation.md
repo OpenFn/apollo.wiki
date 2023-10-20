@@ -5,7 +5,7 @@ OpenFn is a suite of data integration, interoperability, and business process au
 
 - **Objective:** 
 
-The primary objective of this project is to streamline the development process by automating adaptor (code) generation tasks, enhancing developer productivity while maintaining code quality and adherence to best programming practices within OpenFn . A platform leveraging leveraging LLMs is to build to understand the adaptor requirements in a job and return a testable JS adaptor. The initial proposal is represented in the lower two levels in the diagram below. ![Image Caption](./assets/image.png)
+The primary objective of this project is to streamline the development process by automating adaptor (code) generation tasks, enhancing developer productivity while maintaining code quality and adherence to best programming practices within OpenFn . A platform leveraging leveraging LLMs is to build to understand the adaptor requirements in a job and return a testable JS adaptor. The initial proposal is represented in the lower two levels in the diagram below. ![Architecture Diagram](./assets/system-proposal.png)
 
 - **Scope:** 
 
