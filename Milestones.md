@@ -1,4 +1,4 @@
-The whole projects has a duration of 9 weeks. The proposed milestones include a one-week buffer.
+This build-time AI project has a duration of 9 weeks. The proposed milestones include a one-week buffer.
 
 ### Sprint 1: October 16 - October 22
 - Familiarize myself with the company's development environment and guidelines
