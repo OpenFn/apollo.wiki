@@ -1,6 +1,6 @@
 ## Summary
 
-- Set up a release branch and bump versions
+- Set up a release branch and bump versions with `bun changeset version`
 - Merging to main will trigger a git tag and a docker image build (there is no npm release)
 - Raise PRs in `deployment` to update staging and prod
 
