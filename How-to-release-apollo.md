@@ -18,11 +18,11 @@ Whatever branch you're releasing from will be known here as the "release branch"
 
 ## Assembly
 
-All changes on the release branch must include a changeset
+All changes on the release branch must include a changeset.
 
-Run bun changeset version to convert changeset in to the correct version bump and generate changelogs (you can also do this manually but changesets are cool and merged PRs should include them)
+Run `bun changeset version` to convert changesets into the correct version bump and generate changelogs (you can also do this manually but changesets are cool and merged PRs should include them).
 
-Check the diff to make sure the changelog broadly covers everything and that the version looks correct (ie should it be a major?)
+Check the diff to make sure the changelog broadly covers everything and that the version looks correct (ie should it be a major? Is package.json updated?).
 
 When you're happy, commit changes and push to github.
 
