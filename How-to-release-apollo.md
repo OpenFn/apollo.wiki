@@ -36,6 +36,8 @@ The release branch may need a review approval before it can be merged - but at t
 
 Merge the release branch to main to trigger tagging and docker image building.
 
+Check Dockerbug for images https://hub.docker.com/r/openfn/apollo/tags
+
 ## Deployment
 
 Once the Docker image is ready, it needs to be deployed.
